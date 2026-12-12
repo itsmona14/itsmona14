@@ -20,7 +20,7 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| [ai-resume-ats-checker](https://github.com/itsmona14/ai-resume-ats-checker) | LLM-powered ATS scorer with streaming inference, multi-model support, and LaTeX resume rewriting | FastAPI · Next.js · Groq (Llama 3.3) · SSE |
+| [ai-resume-ats-checker](https://github.com/itsmona14/LLM-based-Resume-ATS-Checker.git) | LLM-powered ATS scorer with streaming inference, multi-model support, and LaTeX resume rewriting | FastAPI · Next.js · Groq (Llama 3.3) · SSE |
 | [ai-text-summarizer-agent](https://github.com/itsmona14/ai-text-summarizer-agent) | Agentic summarizer built with Google ADK and Gemini | Python · Google ADK · Gemini |
 | [spring-boot-microservice](https://github.com/itsmona14/spring-boot-microservice) | REST microservice demo with JWT auth and PostgreSQL | Java · Spring Boot · Docker |
 
